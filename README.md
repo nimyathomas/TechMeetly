@@ -1,5 +1,8 @@
 # TechMeetly 
-TechMeetly
-Mobile app for tech meetups. CTO & Backend Developer: Nimya Thomas.
-Tech Stack: Spring Boot, PostgreSQL, React Native
+# TechMeetly
+TechMeetly is a mobile application to connect tech enthusiasts, developers, and innovators through local and online meetups.
+
+**Role:** CTO & Backend Developer
+
+**Tech Stack:** Spring Boot, PostgreSQL, Flutter
 
